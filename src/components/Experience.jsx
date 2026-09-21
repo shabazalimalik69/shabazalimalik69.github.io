@@ -4,9 +4,12 @@ import { FaBriefcase, FaCalendarAlt, FaMapMarkerAlt, FaCheckCircle } from "react
 const Experience = () => {
   const experiences = [
     {
-      role: "Full Stack Developer",
-      company: "Spiderweb Technologies Pvt Ltd",
-      location: "Remote",
+      roles: [
+        { title: "Sr Full Stack & AI Engineer", duration: "Sep 2025 – Present" },
+        { title: "MERN Full Stack Engineer", duration: "Jul 2023 – Sep 2025" }
+      ],
+      company: "SpiderWeb Technologies",
+      location: "Noida, India (Remote)",
       duration: "Jul 2023 – Present",
       type: "Full-time",
       skills: ["TypeScript", "Node.js", "Express.js", "React.js", "OpenAI / Claude / Gemini", "PostgreSQL", "MongoDB", "Socket.IO", "Firebase", "Jest", "CI/CD"],
@@ -19,9 +22,12 @@ const Experience = () => {
       ]
     },
     {
-      role: "Software Engineer",
-      company: "Microchip Payments Pvt Ltd",
-      location: "Karnataka, India",
+      roles: [
+        { title: "MERN Full Stack Engineer", duration: "Jul 2022 – Jun 2023" },
+        { title: "Backend Node js Developer", duration: "Mar 2021 – Jun 2022" }
+      ],
+      company: "Microchip Payments",
+      location: "Hubli Taluka, Karnataka, India (Hybrid)",
       duration: "Mar 2021 – Jun 2023",
       type: "Full-time",
       skills: ["Node.js", "Express.js", "React.js", "MySQL", "Redis", "WhatsApp API", "Payment Gateways", "Clean Architecture"],
@@ -63,11 +69,29 @@ const Experience = () => {
                     <div className="p-2.5 bg-emerald-500/10 text-emerald-400 rounded-lg border border-emerald-500/20">
                       <FaBriefcase className="text-xl" />
                     </div>
-                    <div>
-                      <h3 className="text-xl sm:text-2xl font-bold text-white">
-                        {exp.role}
-                      </h3>
-                      <h4 className="text-base sm:text-lg font-semibold text-emerald-400">
+                    <div className="flex flex-col gap-1 w-full">
+                      {exp.roles ? (
+                        exp.roles.map((r, idx) => (
+                          <div key={idx} className="flex flex-col mb-1 last:mb-0">
+                            <h3 className="text-xl sm:text-2xl font-bold text-white flex flex-wrap items-center gap-2">
+                              {r.title}
+                              {idx === 0 && (
+                                <span className="text-[10px] sm:text-xs text-emerald-400 font-bold px-2 py-0.5 bg-emerald-500/10 rounded-full border border-emerald-500/20 uppercase tracking-widest mt-1 sm:mt-0">
+                                  Promoted
+                                </span>
+                              )}
+                            </h3>
+                            <span className="text-sm font-medium text-slate-400">
+                              {r.duration}
+                            </span>
+                          </div>
+                        ))
+                      ) : (
+                        <h3 className="text-xl sm:text-2xl font-bold text-white">
+                          {exp.role}
+                        </h3>
+                      )}
+                      <h4 className="text-base sm:text-lg font-semibold text-emerald-400 mt-1">
                         {exp.company}
                       </h4>
                     </div>
