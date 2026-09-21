@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.70244186.css",
-    "main.js": "/static/js/main.1f9a2226.js",
+    "main.css": "/static/css/main.3bdaecdb.css",
+    "main.js": "/static/js/main.b378c048.js",
     "static/media/tourzakashmir.png": "/static/media/tourzakashmir.a4a82d2cb1bcf323724f.png",
     "static/media/corecallsolutions.png": "/static/media/corecallsolutions.be75b2424c6f6321d18b.png",
-    "static/media/Shabaz_Malik_Resume.pdf": "/static/media/Shabaz_Malik_Resume.b2e393fa6906213c9d9b.pdf",
+    "static/media/Shabaz_Malik_Resume.pdf": "/static/media/Shabaz_Malik_Resume.817a6b395064888b3c99.pdf",
     "index.html": "/index.html",
-    "main.70244186.css.map": "/static/css/main.70244186.css.map",
-    "main.1f9a2226.js.map": "/static/js/main.1f9a2226.js.map"
+    "main.3bdaecdb.css.map": "/static/css/main.3bdaecdb.css.map",
+    "main.b378c048.js.map": "/static/js/main.b378c048.js.map"
   },
   "entrypoints": [
-    "static/css/main.70244186.css",
-    "static/js/main.1f9a2226.js"
+    "static/css/main.3bdaecdb.css",
+    "static/js/main.b378c048.js"
   ]
 }
