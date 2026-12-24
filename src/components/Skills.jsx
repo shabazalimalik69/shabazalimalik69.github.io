@@ -1,4 +1,6 @@
 import React from 'react'
+import { FaRobot } from 'react-icons/fa';
+import { BiSearchAlt } from 'react-icons/bi';
 import Frontend from '../logos/frontend.png';
 import Backend from '../logos/backend.png';
 import Dsa from '../logos/dsa.png';
@@ -28,6 +30,14 @@ const Skills = () => {
               <div className='shadow-md rounded-md bg-[#565f69] shadow-[#040c16] hover:scale-110 duration-500'>
                   <img className='w-40 h-28 py-3 mx-auto' src={Communication} alt="Communication icon" />
                   <p className='my-4 text-white'>Communication Skills</p>
+              </div>
+              <div className='shadow-md rounded-md bg-[#565f69] shadow-[#040c16] hover:scale-110 duration-500'>
+                  <FaRobot className='w-40 h-28 py-3 mx-auto text-amber-500' aria-hidden="true" />
+                  <p className='my-4 text-white'>Agentic AI</p>
+              </div>
+              <div className='shadow-md rounded-md bg-[#565f69] shadow-[#040c16] hover:scale-110 duration-500'>
+                  <BiSearchAlt className='w-40 h-28 py-3 mx-auto text-amber-500' aria-hidden="true" />
+                  <p className='my-4 text-white'>RAG (Retrieval-Augmented Generation)</p>
               </div>
             
           </div>

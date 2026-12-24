@@ -14,7 +14,7 @@ const Home = () => {
             <h1 className='py-3 text-2xl sm:text-5xl font-bold text-white'>Shabaz Ali Malik</h1>
             <h2 className='py-2 font-bold text-amber-500  text-1xl sm:text-2xl'>Full Stack Web Developer</h2>
             <h6 className='text-justify text-green-500 py-4  max-w-[900px] '>
-            I am a full stack web developer with excellent knowledge of developing web services and a good record of professional achievement having strong technical, organizational, good communication and interpersonal skills. 
+            I am a full stack web developer with excellent knowledge of developing web services and a good record of professional achievement having strong technical, organizational, good communication and interpersonal skills. I also work with Agentic AI and Retrieval-Augmented Generation (RAG).
             </h6>
         <div className=' '>
             <button className='text-amber-500 font-bold group border-2 px-6 py-3 my-2 rounded-md inline-flex items-center hover:bg-green-500 hover:border-[#153441] hover:text-rose-900'>
