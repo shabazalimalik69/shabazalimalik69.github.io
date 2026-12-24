@@ -14,11 +14,11 @@ const Projects = () => {
       subtitle: 'Production Travel & Heritage Booking Platform',
       image: tourzaImg,
       badge: 'Featured Full-Stack App',
-      techStack: ['Next.js', 'OpenAI API', 'Google Gemini', 'PostgreSQL', 'Redis', 'Socket.IO', 'BullMQ', 'AWS SES', 'Tailwind CSS'],
+      techStack: ['Next.js', 'Agentic AI', 'RAG', 'OpenAI API', 'Google Gemini', 'PostgreSQL', 'Redis', 'Socket.IO', 'BullMQ', 'AWS SES', 'Tailwind CSS'],
       description: 'A comprehensive high-performance travel booking and heritage accommodation platform built for scale, featuring AI-powered personalized itinerary generation, real-time availability, and automated cloud workflows.',
       points: [
         'Developed a production travel booking platform featuring real-time room availability, interactive maps, and responsive UX.',
-        'Built an AI itinerary generator leveraging OpenAI and Google Gemini APIs to deliver personalized travel schedules and cost breakdowns.',
+        'Built an Agentic AI & RAG-powered itinerary generator leveraging OpenAI and Google Gemini APIs to deliver personalized travel schedules, grounded destination recommendations, and cost breakdowns.',
         'Constructed asynchronous background jobs with BullMQ and Redis for booking workflows and automated receipt emails via AWS SES.'
       ],
       liveUrl: 'https://tourzakashmir.com',
@@ -29,11 +29,11 @@ const Projects = () => {
       subtitle: 'Enterprise Corporate Operations & CRM Portal',
       image: coreCallImg,
       badge: 'Enterprise Platform',
-      techStack: ['React.js', 'Anthropic Claude', 'Grok API', 'Node.js', 'Express.js', 'MongoDB', 'Redis', 'Material UI'],
+      techStack: ['React.js', 'RAG', 'Anthropic Claude', 'Grok API', 'Node.js', 'Express.js', 'MongoDB', 'Redis', 'Material UI'],
       description: 'A full-scale corporate operations management portal with AI ticket classification, high-concurrency client tracking, real-time analytics aggregation, and secure role-based workflow execution.',
       points: [
         'Delivered a full-stack corporate operations portal featuring role-based authentication, CRM dashboards, and client tracking.',
-        'Implemented an automated ticket classification and conversation summarization pipeline powered by Anthropic Claude and Grok APIs.',
+        'Implemented an automated ticket classification, RAG-based knowledge lookup, and conversation summarization pipeline powered by Anthropic Claude and Grok APIs.',
         'Architected secure RESTful APIs connected to MongoDB, utilizing Redis caching to serve fast analytical metric summaries.'
       ],
       liveUrl: 'https://corecallsolutions.com',

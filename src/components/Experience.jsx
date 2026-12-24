@@ -12,10 +12,10 @@ const Experience = () => {
       location: "Noida, India (Remote)",
       duration: "Jul 2023 – Present",
       type: "Full-time",
-      skills: ["TypeScript", "Node.js", "Express.js", "React.js", "OpenAI / Claude / Gemini", "PostgreSQL", "MongoDB", "Socket.IO", "Firebase", "Jest", "CI/CD"],
+      skills: ["TypeScript", "Node.js", "Express.js", "React.js", "Agentic AI", "RAG", "OpenAI / Claude / Gemini", "PostgreSQL", "MongoDB", "Socket.IO", "Firebase", "Jest", "CI/CD"],
       points: [
         "Architect and scale robust full-stack applications using TypeScript, Node.js, Express.js, and React.js.",
-        "Integrated multi-provider LLM pipelines utilizing OpenAI, Anthropic Claude, and Google Gemini for dynamic content generation, automated data extraction, and conversational agents.",
+        "Integrated multi-provider LLM, Agentic AI, and RAG pipelines utilizing OpenAI, Anthropic Claude, and Google Gemini for dynamic content generation, automated data extraction, context-aware knowledge retrieval, and conversational agents.",
         "Design and deploy high-throughput RESTful APIs, optimizing query executions across PostgreSQL and MongoDB to reduce latency.",
         "Implemented real-time chat and multi-channel push notification pipelines with Socket.IO and Firebase Cloud Messaging.",
         "Integrated automated testing pipelines with Jest and Supertest, maintaining stability, high test coverage, and continuous delivery."

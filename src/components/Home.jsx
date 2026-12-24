@@ -23,7 +23,7 @@ const Home = () => {
               5+ Years Experience
             </span>
             <span className="px-3 py-1 text-xs font-semibold rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
-              AI &amp; LLM Workflows
+              Agentic AI &amp; RAG
             </span>
             <span className="px-3 py-1 text-xs font-semibold rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">
               Kashmir, India
@@ -43,10 +43,10 @@ const Home = () => {
             Sr. Full Stack &amp; AI Engineer
           </h2>
           <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 bg-clip-text text-transparent mt-2">
-            Node.js • TypeScript • React.js • Generative AI
+            Node.js • TypeScript • React.js • Agentic AI &amp; RAG • Generative AI
           </h2>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed mt-4 text-justify md:text-left">
-            Sr. Full Stack &amp; AI Engineer with 5+ years of experience engineering high-performance web applications, resilient backend architectures, and AI-enabled workflows using Node.js, TypeScript, React.js, and modern cloud databases. Proven record of deploying scalable RESTful &amp; GraphQL APIs, integrating foundation LLMs (OpenAI, Anthropic Claude, Google Gemini, Grok), and building real-time messaging pipelines with Socket.IO &amp; BullMQ. Focused on clean code, automated testing, and reliable full-stack delivery.
+            Sr. Full Stack &amp; AI Engineer with 5+ years of experience engineering high-performance web applications, resilient backend architectures, and AI-enabled workflows using Node.js, TypeScript, React.js, and modern cloud databases. Proven record of deploying scalable RESTful &amp; GraphQL APIs, integrating foundation LLMs (OpenAI, Anthropic Claude, Google Gemini, Grok), building Agentic AI workflows and RAG (Retrieval-Augmented Generation) pipelines, and developing real-time messaging systems with Socket.IO &amp; BullMQ. Focused on clean code, automated testing, and reliable full-stack delivery.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4 justify-center md:justify-start">

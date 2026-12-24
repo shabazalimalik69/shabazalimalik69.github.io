@@ -11,10 +11,10 @@ import {
 const Skills = () => {
   const skillCategories = [
     {
-      title: 'AI & LLM Integrations',
+      title: 'AI, Agentic AI & RAG',
       icon: <FaBrain className="text-3xl text-purple-400" />,
-      description: 'Integrating foundation LLMs, conversational agents, prompt engineering, and intelligent streaming workflows.',
-      skills: ['Agentic AI', 'RAG (Retrieval-Augmented Generation)', 'OpenAI API', 'Anthropic Claude', 'Google Gemini', 'Grok', 'Prompt Engineering', 'Streaming Responses', 'Function Calling']
+      description: 'Building Agentic AI workflows and RAG pipelines, integrating foundation LLMs, conversational agents, prompt engineering, and intelligent streaming workflows.',
+      skills: ['Agentic AI Workflows', 'RAG (Retrieval-Augmented Generation)', 'Tool & Function Calling', 'Vector Search & Embeddings', 'OpenAI API', 'Anthropic Claude', 'Google Gemini', 'Grok', 'Prompt Engineering', 'Streaming Responses']
     },
     {
       title: 'Frontend Development',
